@@ -27,7 +27,7 @@
                         </h4>
 
                         <span class="experience-date">
-                            11/2025 - 03/2026
+                            11/2025 - 01/2026
                         </span>
 
                     </div>
@@ -35,25 +35,21 @@
                     <ul>
 
                         <li>
-                            Worked on a multi-tenant system and implemented updates to improve scalability and maintainability.
+                            Built a menu module and QR code generator (shareable via WhatsApp, with public menu and QR routes) for a multi-tenant restaurant system using Laravel, Blade, and MySQL.
                         </li>
-
+                    
                         <li>
-                            Optimized database queries and backend operations, resulting in improved system performance.
+                            Added Arabic and Turkish multilingual support and map search with JavaScript, and fixed redirection bugs with Form Request validation and clear error messages.
                         </li>
-
+                    
                         <li>
-                            Contributed to a booking system by adding new features such as transportation booking and special offers.
+                            Developed personalized travel packages with inline hotel creation and database notifications in a Laravel/Filament tourism platform.
                         </li>
-
+                    
                         <li>
-                            Developed and managed admin functionalities using Filament.
+                            Added full multi-language support to the tourism platform Filament dashboard and built the About Us and Why Us Filament resources along with their API endpoints, with all endpoints tested using Postman.
                         </li>
-
-                        <li>
-                            Built and tested RESTful APIs using Postman to ensure reliability and smooth integration.
-                        </li>
-
+                    
                     </ul>
 
                 </div>
@@ -83,34 +79,29 @@
                     <ul>
 
                         <li>
-                            Developed and maintained backend services for a comprehensive ERP system using Laravel.
+                            Developed and maintained backend services for a modular ERP system using Laravel and MySQL, designing and testing RESTful APIs with Postman.
                         </li>
-
+                    
                         <li>
-                            Designed and implemented RESTful APIs and tested endpoints using Postman.
+                            Refactored 15+ controllers (most of the system) by moving logic into service classes and adding Form Request validation, significantly improving API response times and code maintainability.
                         </li>
-
+                    
                         <li>
-                            Refactored controllers and implemented Form Request validation for better performance and cleaner code.
+                            Built the HR module: employee shifts, shift assignments, attendance tracking, and late/absence penalty rules, with dedicated controllers and services.
                         </li>
-
+                    
                         <li>
-                            Built and integrated HR modules including:
-                            employee shifts, shift assignments, attendance tracking, and penalty management.
+                            Added a Loyalty Points module (earning and redemption rules) to support customer retention.
                         </li>
-
+                    
                         <li>
-                            Added a Loyalty Points module to improve customer retention features.
+                            Implemented a Discount Codes system with code validation, expiry, and usage limits to support promotions.
                         </li>
-
+                    
                         <li>
-                            Implemented a Discount Codes system to support promotions and sales operations.
+                            Coordinated tasks and progress with the team using Trello and Slack in a hybrid work setup.
                         </li>
-
-                        <li>
-                            Collaborated with cross-functional teams to ensure smooth ERP integration.
-                        </li>
-
+                    
                     </ul>
 
                 </div>

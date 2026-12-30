@@ -33,8 +33,10 @@
                             • Developed asynchronous and real-time features using Queues, Events, Listeners, Scheduled Jobs, and Pusher broadcasting. Built a notification system with Mailtrap email notifications (booking confirmations, cancellations with attached invoices, payment, offer, review, arrival, and due date reminders) and admin database notifications for bookings, payments, and reviews. <br/>
                             • Optimized performance and reliability using Redis caching, eager loading, model observers, and a service-layer architecture following Laravel best practices and SOLID principles (Form Requests, API Resources, Policies, Localization, clean maintainable code). <br/>
                             • Implemented secure authentication with Laravel Sanctum, including email verification and OTP-based verification, multilingual support (English & Arabic), and comprehensive admin analytics through Filament widgets and dashboards. <br/>
-                            • Deployed the application to production on Wasmer with an Aiven managed database. Live demo: <a href="https://booking-app-sara55m.wasmer.app/admin" target="_blank" rel="noopener">booking-app-sara55m.wasmer.app/admin</a> <br/>
+                            • Deployed the application to production on Wasmer with an TiDB Cloud managed database. Live demo: <a href="https://booking-app-sara55m.wasmer.app/admin" target="_blank" rel="noopener">booking-app-sara55m.wasmer.app/admin</a> <br/>
                             • Tested and documented all API endpoints with Postman, using collection variables and authenticated requests. The collection is included in the GitHub repository: <a href="https://github.com/sara55m/Booking-App/blob/main/docs/Booking.postman_collection.json" target="_blank" rel="noopener">docs/Booking.postman_collection.json</a><br/>
+                            • <strong>Testing (in progress):</strong> writing automated tests with PHPUnit across the application, from authentication (register, login, OTP verification) to bookings, payments, and the other features, so changes can be made safely.
+
                         </p>
 
                         <a
@@ -59,9 +61,10 @@
                             <span class="badge bg-info">Queues & Scheduler</span>
                             <span class="badge bg-info">Pusher</span>
                             <span class="badge bg-info">Mailtrap</span>
-                            <span class="badge bg-info">Aiven</span>
+                            <span class="badge bg-info">PHPUnit</span>
                             <span class="badge bg-info">Wasmer</span>
-                            <span class="badge bg-info">Bootstrap</span>
+                            <span class="badge bg-info">TiDB Cloud</span>
+                            
                         </div>
                     </div>
 

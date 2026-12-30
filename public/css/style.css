@@ -6,6 +6,7 @@ body {
     font-family: Arial, sans-serif;
 }
 
+
 .navbar{
     z-index: 9999;
 }
@@ -409,15 +410,15 @@ body {
 ========================= */
 
 .about-section {
-
     min-height: 100vh;
-
     display: flex;
     align-items: center;
-
-    padding: 100px 0;
-
+    padding: 70px 0;            
     background: #020b2d;
+}
+
+.about-section .row {
+    align-items: flex-start !important;
 }
 
 /* SUBTITLE */
@@ -436,27 +437,24 @@ body {
 /* TITLE */
 
 .about-title {
-
-    font-size: 60px;
-
+    font-size: 46px;            
+    line-height: 1.2;
     font-weight: 700;
-
     color: white;
-
-    margin-bottom: 30px;
+    margin-bottom: 22px;
 }
 
 /* TEXT */
 
 .about-text {
-
     color: rgba(255,255,255,0.75);
+    font-size: 17.5px;            
+    line-height: 1.7;           
+    margin-bottom: 28px;
+}
 
-    font-size: 18px;
-
-    line-height: 1.9;
-
-    margin-bottom: 40px;
+.about-text p {
+    margin-bottom: 0.9rem;
 }
 
 /* INFO */
@@ -471,23 +469,21 @@ body {
 }
 
 .info-item {
-
     color: white;
-
-    padding: 18px;
-
-    background: rgba(255,255,255,0.04);
-
+    background: rgba(255,255,255,0.03);
     border: 1px solid rgba(255,255,255,0.08);
-
-    border-radius: 15px;
+    border-radius: 16px;
+    padding: 18px;             
+    font-size: 15px;
+    transition: 0.3s;
 }
 
 .info-item span {
-
-    color: #00c3ff;
-
-    font-weight: 600;
+    color: #00cfff;
+    font-weight: 700;
+    display: block;
+    margin-bottom: 6px;        
+    font-size: 17px;           
 }
 
 /* IMAGE */
@@ -500,24 +496,14 @@ body {
 }
 
 .about-image {
-
-    width: 350px;
-
-    height: 450px;
-
+    width: 320px;               
+    height: 410px;              
     object-fit: cover;
-
     border-radius: 30px;
-
     position: relative;
-
     z-index: 2;
-
     border: 2px solid rgba(0,195,255,0.3);
-
-    box-shadow:
-        0 0 40px rgba(0,195,255,0.2),
-        0 20px 40px rgba(0,0,0,0.4);
+    box-shadow: 0 0 40px rgba(0,195,255,0.2), 0 20px 40px rgba(0,0,0,0.4);
 }
 
 /* BORDER */
@@ -622,35 +608,21 @@ body {
 
 /* RESPONSIVE */
 
+@media (min-width: 992px) {
+    .about-image-wrapper {
+        position: sticky;
+        top: 100px;
+    }
+}
+
 @media (max-width: 992px) {
-
-    .about-title {
-
-        font-size: 45px;
-    }
-
-    .about-image {
-
-        width: 300px;
-        height: 380px;
-
-        margin-top: 50px;
-    }
-
+    .about-title { font-size: 38px; }
+    .about-image { width: 280px; height: 360px; margin-top: 40px; }
 }
 
 @media (max-width: 768px) {
-
-    .about-info {
-
-        grid-template-columns: 1fr;
-    }
-
-    .about-title {
-
-        font-size: 38px;
-    }
-
+    .about-info { grid-template-columns: 1fr; }
+    .about-title { font-size: 32px; }
 }
 
 
@@ -1296,6 +1268,33 @@ body {
     line-height: 1.9;
 
     margin-bottom: 0;
+}
+
+.training-points {
+    padding-left: 18px;
+    margin: 14px 0;
+    color: rgba(255,255,255,0.75);
+    font-size: 15.5px;
+    line-height: 1.7;
+}
+
+.training-points li { margin-bottom: 8px; }
+.training-points li::marker { color: #00c3ff; }
+
+.training-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 18px;
+}
+
+.training-tags span {
+    padding: 4px 12px;
+    font-size: 13px;
+    color: #00cfff;
+    border: 1px solid rgba(0,195,255,0.3);
+    border-radius: 20px;
+    background: rgba(0,195,255,0.08);
 }
 
 /* RESPONSIVE */

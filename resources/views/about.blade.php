@@ -16,25 +16,16 @@
                 </p>
 
                 <h1 class="about-title">
-                    Passionate Backend Developer
+                    Junior Backend Developer building reliable Laravel apps
                 </h1>
 
-                <p class="about-text">
-                    Junior Backend Laravel Developer with hands-on experience
-                    building scalable web applications using Laravel, PHP,
-                    MySQL, and REST APIs.
-
-                    Graduated in 2023 from the faculty of Computers and Information
-                    in Mansoura University with an excellent degree and as the sixth on my class.
-
-                    Experienced in developing booking systems, job portals,
-                    blog platforms, and backend dashboards with clean
-                    architecture and database design principles.
-
-                    Passionate about backend development, problem solving,
-                    performance optimization, and continuously learning modern
-                    web technologies to build secure and efficient applications.
-                </p>
+                <div class="about-text">
+                    <p>Junior Backend Developer from Egypt with over a year of experience building RESTful APIs and web applications using PHP, Laravel, and MySQL, including ERP and booking platforms used in production.</p>
+                
+                    <p>I've built booking systems, job portals, and admin dashboards with Filament, following clean architecture and solid database design. My Booking Platform includes Stripe payments with partial payments and refunds, and Groq-powered AI features.</p>
+                
+                    <p>I'm organized, I plan my work carefully, and I adapt quickly to change. I use AI tools like Claude for code reviews and debugging, then test everything myself. I enjoy working in teams where people help each other and I learn something new every day.</p>
+                </div>
 
                 <div class="about-info">
 
@@ -50,7 +41,7 @@
 
                     <div class="info-item">
                         <span>Location:</span>
-                        Egypt , Dakahlia , Mansoura
+                        Egypt , Damietta , New Damietta
                     </div>
 
                     <div class="info-item">

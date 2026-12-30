@@ -14,16 +14,16 @@
             </p>
 
             <h1 class="skills-title">
-                Technical Expertise
+                My Tech Stack & Skills
             </h1>
 
         </div>
 
         <!-- SKILLS GRID -->
-        <div class="row g-6">
+        <div class="row g-4">
 
             <!-- BACKEND -->
-            <div class="col-lg-4">
+            <div class="col-lg-4 col-md-6">
 
                 <div class="skill-card">
 
@@ -52,6 +52,8 @@
                         <li>Laravel Sanctum</li>
                         <li>Stripe API</li>
                         <li>Redis</li>
+                        <li>Pusher (real-time broadcasting)</li>
+                        <li>Real-Time Notifications</li>
 
                     </ul>
 
@@ -60,7 +62,7 @@
             </div>
 
             <!-- DATABASE -->
-            <div class="col-lg-4">
+            <div class="col-lg-4 col-md-6">
 
                 <div class="skill-card">
 
@@ -92,7 +94,7 @@
             </div>
 
             <!-- FRONTEND -->
-            <div class="col-lg-4">
+            <div class="col-lg-4 col-md-6">
 
                 <div class="skill-card">
 
@@ -115,8 +117,32 @@
 
             </div>
 
+             <!-- AI-ASSISTED DEVELOPMENT -->
+             <div class="col-lg-4 col-md-6">
+
+                <div class="skill-card">
+
+                    <div class="skill-icon">
+                        <i class="bi bi-people"></i>
+                    </div>
+
+                    <h3>AI-ASSISTED DEVELOPMENT</h3>
+
+                    <ul class="skill-list">
+
+                        <li>AI Agents &amp; Claude for Code Reviews</li>
+                        <li>Debugging with AI Assistance</li>
+                        <li>Reviewing &amp; Testing AI-Generated Code</li>
+                        <li>Faster, High-Quality Delivery</li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
             <!-- SOFT SKILLS -->
-            <div class="col-lg-4">
+            <div class="col-lg-4 col-md-6">
 
                 <div class="skill-card">
 
